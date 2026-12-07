@@ -55,7 +55,7 @@ yaml2kvd --reverse values.kvd
 
 ```toml
 [dependencies]
-yaml2kvd = "1.1.0"
+yaml2kvd = "1.1.1"
 ```
 
 ```rust
